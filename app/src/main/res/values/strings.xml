@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">S70446Lab1Task2</string>
+    <string name="dashboard_title">Dashboard</string>
+    <string name="profile">Profile</string>
+    <string name="profile_name">John Doe</string>
+    <string name="profile_status">Online</string>
+    <string name="edit">Edit</string>
+    <string name="message_count">12</string>
+    <string name="messages">Messages</string>
+    <string name="notification_count">3</string>
+    <string name="notifications">Notifications</string>
+    <string name="add">Add</string>
+    <string name="home">Home</string>
+    <string name="settings">Settings</string>
+</resources>
